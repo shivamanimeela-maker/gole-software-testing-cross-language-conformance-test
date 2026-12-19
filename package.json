@@ -1,0 +1,17 @@
+{
+  "name": "gole-software-testing-cross-language-conformance-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "generate:vectors": "node scripts/generate_vectors.mjs",
+    "generate:matrix": "node docs/generate_traceability.mjs",
+    "test": "jest --verbose --json --outputFile=docs/jest_results.json"
+  },
+  "dependencies": {
+    "@gole-number-system/gole-core": "^1.0.0"
+  },
+  "devDependencies": {
+    "fast-check": "3.23.2",
+    "jest": "^29.7.0"
+  }
+}
