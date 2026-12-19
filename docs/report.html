@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Gole Cross-Language Conformance Test Suite — Plan &amp; Report</title>
+  <style>
+    @page { size: A4; margin: 14mm 12mm; }
+    body { font-family: "Segoe UI", Arial, sans-serif; color: #1e293b; font-size: 9.2pt; line-height: 1.42; margin: 0; }
+    h1 { font-size: 16.5pt; color: #0f172a; margin: 0 0 4px; }
+    h2 { font-size: 11.8pt; color: #0f172a; margin: 13px 0 5px; padding-bottom: 3px; border-bottom: 1.5px solid #cbd5e1; }
+    h3 { font-size: 9.8pt; color: #1e3a8a; margin: 9px 0 3px; }
+    p, li { margin: 3px 0; }
+    .meta { font-size: 8.3pt; color: #475569; margin-bottom: 10px; }
+    table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8pt; }
+    th, td { border: 1px solid #cbd5e1; padding: 4px 6px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; color: #0f172a; font-weight: 700; }
+    .pass { display: inline-block; padding: 1px 5px; border-radius: 3px; background: #dcfce7; color: #166534; font-weight: 700; font-size: 7.3pt; }
+    .warn { display: inline-block; padding: 1px 5px; border-radius: 3px; background: #fef3c7; color: #92400e; font-weight: 700; font-size: 7.3pt; }
+    .box { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #1e3a8a; padding: 7px 10px; margin: 8px 0; border-radius: 4px; }
+    code { background: #f1f5f9; padding: 0.5px 2.5px; border-radius: 2px; font-size: 8pt; }
+    .page-break { page-break-before: always; }
+  </style>
+</head>
+<body>
+  <h1>Cross-Language Conformance Test Suite — Gole Number System</h1>
+  <div class="meta">
+    <strong>Track:</strong> Software Testing (Manual + Automation) — eSetu Solutions Pvt. Ltd. Round 2 Assignment (Q3 of 3)<br/>
+    <strong>Candidate:</strong> Shivamani Meela | <strong>Date:</strong> 19 December 2026 | <strong>Repo:</strong> <code>gole-software-testing-cross-language-conformance-test</code><br/>
+    <strong>Canonical Generator:</strong> <code>@gole-number-system/gole-core@1.0.0</code> (MIT) | <strong>Attribution:</strong> <code>Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in</code>
+  </div>
+
+  <h2>1. Conformance Test Plan — Scope, Spec &amp; Approach</h2>
+  <p>This suite provides a single language-neutral JSON contract (<code>vectors/gole_conformance_vectors.json</code>, <strong>146 vectors</strong>) so any Gole library (JavaScript, Python, Dart, Rust, Go) can prove identical behaviour via a thin pluggable adapter (<code>toGole</code>, <code>toGolePUA</code>, <code>golePairs</code>, <code>goleCount</code>, <code>fromGole</code>, <code>fromGolePUA</code>).</p>
+
+  <h3>Input &amp; Mode Specification (Language-Neutral Strings Only)</h3>
+  <table>
+    <tr><th style="width:20%;">Mode / Rule</th><th>Behaviour Contract</th></tr>
+    <tr><td><strong><code>"integer"</code> mode</strong></td><td>Accepts ASCII <code>^[0-9]+$</code> strings only. Redundant leading zeros stripped (except <code>"0"</code> stays <code>"0"</code>). Whole part left-padded with <code>"0"</code> to even length (or <code>minPairs × 2</code> if larger), then split into 2-digit pairs <code>["00".."99"]</code>.</td></tr>
+    <tr><td><strong><code>"identifier"</code> mode</strong></td><td>Accepts ASCII <code>^[0-9]+$</code> strings only. <strong>Leading zeros preserved</strong> (e.g. <code>"0007" → ["00","07"]</code>, <code>"00123" → ["00","01","23"]</code>). Never cast to JS <code>Number</code>; round-trips via <code>golePairs()</code> and <code>fromGolePUA(toGolePUA(id))</code> so 50+ digit IDs stay lossless.</td></tr>
+    <tr><td><strong>Invalid Input Error Codes (Strict Layer)</strong></td><td><code>ERR_EMPTY_INPUT</code> (<code>""</code>) · <code>ERR_WHITESPACE</code> (<code>"   "</code>, <code>" 123"</code>, <code>"123 "</code>, <code>"12 34"</code>) · <code>ERR_SIGN_NOT_ALLOWED</code> (<code>+</code>, <code>-</code>, U+2212) · <code>ERR_DECIMAL_NOT_ALLOWED</code> (<code>"12.5"</code>, <code>".5"</code>, <code>"12."</code>) · <code>ERR_UNICODE_LOOKALIKE_DIGIT</code> (Arabic-Indic <code>١٢٣</code>, Full-width <code>１２３</code>, Devanagari <code>१२३</code>, Bengali <code>০১২</code>) · <code>ERR_NON_NUMERIC</code> (<code>"abc"</code>, <code>"12a34"</code>, <code>"12,345"</code>, <code>"NaN"</code>, <code>"Infinity"</code>).</td></tr>
+    <tr><td><strong>Core Package Assumption</strong></td><td>Measured against <code>@gole-number-system/gole-core@1.0.0</code>, the official library is intentionally permissive for mixed-text rendering (no exceptions thrown on invalid strings). Our JS adapter delegates all valid conversions directly to <code>gole-core</code> while enforcing <code>ERR_*</code> codes at the conformance boundary.</td></tr>
+    <tr><td><strong>Python Adapter Note</strong></td><td>No official Gole Python package is listed on PyPI as of Dec 2026. <code>adapters/py/gole_adapter.py</code> mirrors <code>gole-core</code>'s function names using the documented <code>U+E441..U+E4A4</code> PUA range so implementers can swap it once an official package ships.</td></tr>
+  </table>
+
+  <h2>2. Traceability Matrix (<code>docs/traceability_matrix.csv</code>)</h2>
+  <table>
+    <tr><th>Req ID</th><th>Requirement Summary</th><th>Vector IDs</th><th>Jest Runner</th><th>Pytest Runner</th></tr>
+    <tr><td><strong>REQ-01</strong></td><td>All 100 base-100 digit pairs (<code>00..99</code>) map uniquely to 1 Gole symbol</td><td><code>VEC-PAIR-00 .. VEC-PAIR-99</code> (100 vectors)</td><td><code>conformance.test.js [REQ-01]</code></td><td><code>test_conformance_vector</code></td></tr>
+    <tr><td><strong>REQ-02</strong></td><td>Integer mode handles canonical boundaries (<code>0, 7, 99, 100, 101, 1000, 9999, 123456</code>)</td><td><code>VEC-BND-000 .. VEC-BND-123456</code> (8 vectors)</td><td><code>conformance.test.js [REQ-02]</code></td><td><code>test_conformance_vector</code></td></tr>
+    <tr><td><strong>REQ-03</strong></td><td>Odd-length whole numbers left-pad with <code>"0"</code> to even length</td><td><code>VEC-BND-999, 10000; VEC-ODD-1, 123, 12345, 1234567</code> (6 vectors)</td><td><code>conformance.test.js [REQ-03]</code></td><td><code>test_conformance_vector</code></td></tr>
+    <tr><td><strong>REQ-04</strong></td><td>Integer mode strips redundant leading zeros &amp; honors <code>minPairs</code></td><td><code>VEC-INT-LEADZERO; VEC-INT-MINPAIRS</code> (2 vectors)</td><td><code>conformance.test.js [REQ-04]</code></td><td><code>test_conformance_vector</code></td></tr>
+    <tr><td><strong>REQ-05</strong></td><td>Identifier mode preserves leading zeros &amp; honors <code>minPairs</code></td><td><code>VEC-ID-00 .. VEC-ID-MINP4</code> (7 vectors)</td><td><code>conformance.test.js [REQ-05]</code></td><td><code>test_conformance_vector</code></td></tr>
+    <tr><td><strong>REQ-06</strong></td><td>50+ digit strings convert losslessly without IEEE-754 precision loss</td><td><code>VEC-BIG-50; VEC-BIG-51; VEC-BIG-64-ID</code> (3 vectors)</td><td><code>conformance.test.js [REQ-06]</code></td><td><code>test_conformance_vector</code></td></tr>
+    <tr><td><strong>REQ-07</strong></td><td>Strict validation rejects invalid inputs with standardized <code>ERR_*</code> codes</td><td><code>VEC-ERR-EMPTY .. VEC-ERR-INF</code> (20 vectors)</td><td><code>conformance.test.js [REQ-07]</code></td><td><code>test_conformance_vector</code></td></tr>
+    <tr><td><strong>REQ-08</strong></td><td>Property-based round-trip &amp; <code>ceil(len/2)</code> length invariants</td><td>Generators (1–60 digit IDs; ints <code>[0..10^12]</code>)</td><td><code>PROP-01, PROP-02</code> (<code>fast-check</code>)</td><td><code>test_prop_*</code> (<code>hypothesis</code>)</td></tr>
+  </table>
+
+  <div class="page-break"></div>
+
+  <h2>3. Execution Results &amp; Measurement Labels</h2>
+  <table>
+    <tr><th>Runner / Environment</th><th>Label</th><th>Result</th><th>Notes</th></tr>
+    <tr><td><strong>Jest + <code>fast-check@3.23.2</code></strong><br/>Node.js <code>v26.14.0</code>, Windows 11</td><td><span class="pass">MEASURED</span></td><td><strong>148 / 148 PASSED</strong><br/><code>7.135 s</code></td><td>146 vector tests + 2 property-based tests (<code>200</code> runs each). Raw log: <code>docs/jest_results.json</code>.</td></tr>
+    <tr><td><strong>pytest + <code>hypothesis</code></strong><br/>Python 3.10+</td><td><span class="warn">NOT EXECUTED</span></td><td>Ready to run</td><td>Python / <code>pytest</code> not installed in this Windows environment; runner and adapter are included and ready for <code>pytest runners/pytest/test_conformance.py</code>.</td></tr>
+  </table>
+
+  <h3>Sample Conformance Vector Excerpt (<code>vectors/gole_conformance_vectors.json</code>)</h3>
+  <table>
+    <tr><th>Vector ID</th><th>Mode</th><th>Input</th><th>Expected Pairs / Ligature / Count</th><th>Expected Error</th></tr>
+    <tr><td><code>VEC-PAIR-00</code></td><td><code>identifier</code></td><td><code>"00"</code></td><td><code>["00"]</code> / <code>"00"</code> / <code>1</code></td><td><code>null</code></td></tr>
+    <tr><td><code>VEC-PAIR-99</code></td><td><code>identifier</code></td><td><code>"99"</code></td><td><code>["99"]</code> / <code>"99"</code> / <code>1</code></td><td><code>null</code></td></tr>
+    <tr><td><code>VEC-BND-100</code></td><td><code>integer</code></td><td><code>"100"</code></td><td><code>["01","00"]</code> / <code>"0100"</code> / <code>2</code></td><td><code>null</code></td></tr>
+    <tr><td><code>VEC-ID-0007</code></td><td><code>identifier</code></td><td><code>"0007"</code></td><td><code>["00","07"]</code> / <code>"0007"</code> / <code>2</code></td><td><code>null</code></td></tr>
+    <tr><td><code>VEC-ID-00123</code></td><td><code>identifier</code></td><td><code>"00123"</code></td><td><code>["00","01","23"]</code> / <code>"000123"</code> / <code>3</code></td><td><code>null</code></td></tr>
+    <tr><td><code>VEC-BIG-64-ID</code></td><td><code>identifier</code></td><td><code>"0000" + "1234567890"×6</code></td><td>32 pairs / 64 digits / <code>32</code></td><td><code>null</code></td></tr>
+    <tr><td><code>VEC-ERR-EMPTY</code></td><td><code>integer</code></td><td><code>""</code></td><td><code>null</code></td><td><code>ERR_EMPTY_INPUT</code></td></tr>
+    <tr><td><code>VEC-ERR-ARABIC</code></td><td><code>integer</code></td><td><code>"١٢٣"</code></td><td><code>null</code></td><td><code>ERR_UNICODE_LOOKALIKE_DIGIT</code></td></tr>
+    <tr><td><code>VEC-ERR-DEVANAGARI</code></td><td><code>integer</code></td><td><code>"१२३"</code></td><td><code>null</code></td><td><code>ERR_UNICODE_LOOKALIKE_DIGIT</code></td></tr>
+    <tr><td><code>VEC-ERR-DEC</code></td><td><code>integer</code></td><td><code>"12.5"</code></td><td><code>null</code></td><td><code>ERR_DECIMAL_NOT_ALLOWED</code></td></tr>
+  </table>
+
+  <div class="box">
+    <h3>Why Language-Neutral Adapters Matter</h3>
+    <p>Any new implementation (Go, Rust, Dart <code>gole_core</code>, Java, or future official Python package) plugs into <code>runners/jest/</code> or <code>runners/pytest/</code> simply by exporting the 6 functions (<code>toGole</code>, <code>toGolePUA</code>, <code>golePairs</code>, <code>goleCount</code>, <code>fromGole</code>, <code>fromGolePUA</code>). No test vector uses JS <code>BigInt</code>, <code>Number</code>, or Python <code>int</code> literals—every input is a plain UTF-8 string.</p>
+  </div>
+
+  <h2>4. Sources, AI Disclosure &amp; Licences</h2>
+  <ul>
+    <li><strong>Sources Cited:</strong> <code>https://www.esetu.in/gole-number-system/technology-integration</code>, <code>https://github.com/esetu-solutions/gole-number-system-fonts</code> (<code>fonts/PUA</code> for Pillow rendering in Python), <code>https://www.esetu.in/gole-number-system/licence</code>, and installed <code>@gole-number-system/gole-core@1.0.0</code> README &amp; <code>.d.ts</code>.</li>
+    <li><strong>AI Disclosure:</strong> AI assistance was used to scaffold the vector generator, adapters, Jest/pytest runners, and PDF layout. All 146 vectors and 148/148 Jest + <code>fast-check</code> test results were generated and measured locally on 19 Dec 2026; vector count (<code>146</code>) and test time (<code>7.135 s</code>) are <strong>measured</strong>, and <code>pytest</code> execution is explicitly marked <strong>not executed</strong>.</li>
+    <li><strong>Licence &amp; Attribution:</strong> Repository code is MIT-licensed; Gole font &amp; system are under Gole Number System Community Licence v1.0. Attribution: <code>Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in</code></li>
+  </ul>
+</body>
+</html>
