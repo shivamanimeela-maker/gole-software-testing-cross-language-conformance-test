@@ -1,0 +1,2121 @@
+{
+  "specVersion": "1.0.0",
+  "generatedBy": "@gole-number-system/gole-core@1.0.0",
+  "generatedAt": "2026-12-19T04:58:01.488Z",
+  "attribution": "Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in",
+  "vectorCount": 146,
+  "vectors": [
+    {
+      "id": "VEC-PAIR-00",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 00 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "00",
+      "minPairs": null,
+      "expectedPairs": [
+        "00"
+      ],
+      "expectedLigature": "00",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-01",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 01 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "01",
+      "minPairs": null,
+      "expectedPairs": [
+        "01"
+      ],
+      "expectedLigature": "01",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-02",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 02 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "02",
+      "minPairs": null,
+      "expectedPairs": [
+        "02"
+      ],
+      "expectedLigature": "02",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-03",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 03 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "03",
+      "minPairs": null,
+      "expectedPairs": [
+        "03"
+      ],
+      "expectedLigature": "03",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-04",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 04 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "04",
+      "minPairs": null,
+      "expectedPairs": [
+        "04"
+      ],
+      "expectedLigature": "04",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-05",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 05 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "05",
+      "minPairs": null,
+      "expectedPairs": [
+        "05"
+      ],
+      "expectedLigature": "05",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-06",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 06 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "06",
+      "minPairs": null,
+      "expectedPairs": [
+        "06"
+      ],
+      "expectedLigature": "06",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-07",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 07 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "07",
+      "minPairs": null,
+      "expectedPairs": [
+        "07"
+      ],
+      "expectedLigature": "07",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-08",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 08 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "08",
+      "minPairs": null,
+      "expectedPairs": [
+        "08"
+      ],
+      "expectedLigature": "08",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-09",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 09 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "09",
+      "minPairs": null,
+      "expectedPairs": [
+        "09"
+      ],
+      "expectedLigature": "09",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-10",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 10 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "10",
+      "minPairs": null,
+      "expectedPairs": [
+        "10"
+      ],
+      "expectedLigature": "10",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-11",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 11 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "11",
+      "minPairs": null,
+      "expectedPairs": [
+        "11"
+      ],
+      "expectedLigature": "11",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-12",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 12 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "12",
+      "minPairs": null,
+      "expectedPairs": [
+        "12"
+      ],
+      "expectedLigature": "12",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-13",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 13 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "13",
+      "minPairs": null,
+      "expectedPairs": [
+        "13"
+      ],
+      "expectedLigature": "13",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-14",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 14 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "14",
+      "minPairs": null,
+      "expectedPairs": [
+        "14"
+      ],
+      "expectedLigature": "14",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-15",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 15 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "15",
+      "minPairs": null,
+      "expectedPairs": [
+        "15"
+      ],
+      "expectedLigature": "15",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-16",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 16 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "16",
+      "minPairs": null,
+      "expectedPairs": [
+        "16"
+      ],
+      "expectedLigature": "16",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-17",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 17 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "17",
+      "minPairs": null,
+      "expectedPairs": [
+        "17"
+      ],
+      "expectedLigature": "17",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-18",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 18 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "18",
+      "minPairs": null,
+      "expectedPairs": [
+        "18"
+      ],
+      "expectedLigature": "18",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-19",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 19 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "19",
+      "minPairs": null,
+      "expectedPairs": [
+        "19"
+      ],
+      "expectedLigature": "19",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-20",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 20 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "20",
+      "minPairs": null,
+      "expectedPairs": [
+        "20"
+      ],
+      "expectedLigature": "20",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-21",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 21 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "21",
+      "minPairs": null,
+      "expectedPairs": [
+        "21"
+      ],
+      "expectedLigature": "21",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-22",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 22 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "22",
+      "minPairs": null,
+      "expectedPairs": [
+        "22"
+      ],
+      "expectedLigature": "22",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-23",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 23 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "23",
+      "minPairs": null,
+      "expectedPairs": [
+        "23"
+      ],
+      "expectedLigature": "23",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-24",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 24 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "24",
+      "minPairs": null,
+      "expectedPairs": [
+        "24"
+      ],
+      "expectedLigature": "24",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-25",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 25 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "25",
+      "minPairs": null,
+      "expectedPairs": [
+        "25"
+      ],
+      "expectedLigature": "25",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-26",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 26 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "26",
+      "minPairs": null,
+      "expectedPairs": [
+        "26"
+      ],
+      "expectedLigature": "26",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-27",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 27 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "27",
+      "minPairs": null,
+      "expectedPairs": [
+        "27"
+      ],
+      "expectedLigature": "27",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-28",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 28 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "28",
+      "minPairs": null,
+      "expectedPairs": [
+        "28"
+      ],
+      "expectedLigature": "28",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-29",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 29 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "29",
+      "minPairs": null,
+      "expectedPairs": [
+        "29"
+      ],
+      "expectedLigature": "29",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-30",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 30 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "30",
+      "minPairs": null,
+      "expectedPairs": [
+        "30"
+      ],
+      "expectedLigature": "30",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-31",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 31 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "31",
+      "minPairs": null,
+      "expectedPairs": [
+        "31"
+      ],
+      "expectedLigature": "31",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-32",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 32 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "32",
+      "minPairs": null,
+      "expectedPairs": [
+        "32"
+      ],
+      "expectedLigature": "32",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-33",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 33 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "33",
+      "minPairs": null,
+      "expectedPairs": [
+        "33"
+      ],
+      "expectedLigature": "33",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-34",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 34 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "34",
+      "minPairs": null,
+      "expectedPairs": [
+        "34"
+      ],
+      "expectedLigature": "34",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-35",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 35 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "35",
+      "minPairs": null,
+      "expectedPairs": [
+        "35"
+      ],
+      "expectedLigature": "35",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-36",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 36 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "36",
+      "minPairs": null,
+      "expectedPairs": [
+        "36"
+      ],
+      "expectedLigature": "36",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-37",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 37 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "37",
+      "minPairs": null,
+      "expectedPairs": [
+        "37"
+      ],
+      "expectedLigature": "37",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-38",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 38 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "38",
+      "minPairs": null,
+      "expectedPairs": [
+        "38"
+      ],
+      "expectedLigature": "38",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-39",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 39 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "39",
+      "minPairs": null,
+      "expectedPairs": [
+        "39"
+      ],
+      "expectedLigature": "39",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-40",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 40 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "40",
+      "minPairs": null,
+      "expectedPairs": [
+        "40"
+      ],
+      "expectedLigature": "40",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-41",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 41 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "41",
+      "minPairs": null,
+      "expectedPairs": [
+        "41"
+      ],
+      "expectedLigature": "41",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-42",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 42 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "42",
+      "minPairs": null,
+      "expectedPairs": [
+        "42"
+      ],
+      "expectedLigature": "42",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-43",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 43 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "43",
+      "minPairs": null,
+      "expectedPairs": [
+        "43"
+      ],
+      "expectedLigature": "43",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-44",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 44 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "44",
+      "minPairs": null,
+      "expectedPairs": [
+        "44"
+      ],
+      "expectedLigature": "44",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-45",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 45 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "45",
+      "minPairs": null,
+      "expectedPairs": [
+        "45"
+      ],
+      "expectedLigature": "45",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-46",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 46 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "46",
+      "minPairs": null,
+      "expectedPairs": [
+        "46"
+      ],
+      "expectedLigature": "46",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-47",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 47 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "47",
+      "minPairs": null,
+      "expectedPairs": [
+        "47"
+      ],
+      "expectedLigature": "47",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-48",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 48 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "48",
+      "minPairs": null,
+      "expectedPairs": [
+        "48"
+      ],
+      "expectedLigature": "48",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-49",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 49 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "49",
+      "minPairs": null,
+      "expectedPairs": [
+        "49"
+      ],
+      "expectedLigature": "49",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-50",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 50 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "50",
+      "minPairs": null,
+      "expectedPairs": [
+        "50"
+      ],
+      "expectedLigature": "50",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-51",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 51 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "51",
+      "minPairs": null,
+      "expectedPairs": [
+        "51"
+      ],
+      "expectedLigature": "51",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-52",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 52 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "52",
+      "minPairs": null,
+      "expectedPairs": [
+        "52"
+      ],
+      "expectedLigature": "52",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-53",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 53 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "53",
+      "minPairs": null,
+      "expectedPairs": [
+        "53"
+      ],
+      "expectedLigature": "53",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-54",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 54 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "54",
+      "minPairs": null,
+      "expectedPairs": [
+        "54"
+      ],
+      "expectedLigature": "54",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-55",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 55 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "55",
+      "minPairs": null,
+      "expectedPairs": [
+        "55"
+      ],
+      "expectedLigature": "55",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-56",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 56 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "56",
+      "minPairs": null,
+      "expectedPairs": [
+        "56"
+      ],
+      "expectedLigature": "56",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-57",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 57 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "57",
+      "minPairs": null,
+      "expectedPairs": [
+        "57"
+      ],
+      "expectedLigature": "57",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-58",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 58 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "58",
+      "minPairs": null,
+      "expectedPairs": [
+        "58"
+      ],
+      "expectedLigature": "58",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-59",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 59 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "59",
+      "minPairs": null,
+      "expectedPairs": [
+        "59"
+      ],
+      "expectedLigature": "59",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-60",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 60 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "60",
+      "minPairs": null,
+      "expectedPairs": [
+        "60"
+      ],
+      "expectedLigature": "60",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-61",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 61 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "61",
+      "minPairs": null,
+      "expectedPairs": [
+        "61"
+      ],
+      "expectedLigature": "61",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-62",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 62 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "62",
+      "minPairs": null,
+      "expectedPairs": [
+        "62"
+      ],
+      "expectedLigature": "62",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-63",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 63 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "63",
+      "minPairs": null,
+      "expectedPairs": [
+        "63"
+      ],
+      "expectedLigature": "63",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-64",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 64 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "64",
+      "minPairs": null,
+      "expectedPairs": [
+        "64"
+      ],
+      "expectedLigature": "64",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-65",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 65 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "65",
+      "minPairs": null,
+      "expectedPairs": [
+        "65"
+      ],
+      "expectedLigature": "65",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-66",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 66 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "66",
+      "minPairs": null,
+      "expectedPairs": [
+        "66"
+      ],
+      "expectedLigature": "66",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-67",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 67 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "67",
+      "minPairs": null,
+      "expectedPairs": [
+        "67"
+      ],
+      "expectedLigature": "67",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-68",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 68 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "68",
+      "minPairs": null,
+      "expectedPairs": [
+        "68"
+      ],
+      "expectedLigature": "68",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-69",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 69 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "69",
+      "minPairs": null,
+      "expectedPairs": [
+        "69"
+      ],
+      "expectedLigature": "69",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-70",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 70 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "70",
+      "minPairs": null,
+      "expectedPairs": [
+        "70"
+      ],
+      "expectedLigature": "70",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-71",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 71 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "71",
+      "minPairs": null,
+      "expectedPairs": [
+        "71"
+      ],
+      "expectedLigature": "71",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-72",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 72 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "72",
+      "minPairs": null,
+      "expectedPairs": [
+        "72"
+      ],
+      "expectedLigature": "72",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-73",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 73 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "73",
+      "minPairs": null,
+      "expectedPairs": [
+        "73"
+      ],
+      "expectedLigature": "73",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-74",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 74 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "74",
+      "minPairs": null,
+      "expectedPairs": [
+        "74"
+      ],
+      "expectedLigature": "74",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-75",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 75 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "75",
+      "minPairs": null,
+      "expectedPairs": [
+        "75"
+      ],
+      "expectedLigature": "75",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-76",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 76 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "76",
+      "minPairs": null,
+      "expectedPairs": [
+        "76"
+      ],
+      "expectedLigature": "76",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-77",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 77 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "77",
+      "minPairs": null,
+      "expectedPairs": [
+        "77"
+      ],
+      "expectedLigature": "77",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-78",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 78 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "78",
+      "minPairs": null,
+      "expectedPairs": [
+        "78"
+      ],
+      "expectedLigature": "78",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-79",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 79 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "79",
+      "minPairs": null,
+      "expectedPairs": [
+        "79"
+      ],
+      "expectedLigature": "79",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-80",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 80 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "80",
+      "minPairs": null,
+      "expectedPairs": [
+        "80"
+      ],
+      "expectedLigature": "80",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-81",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 81 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "81",
+      "minPairs": null,
+      "expectedPairs": [
+        "81"
+      ],
+      "expectedLigature": "81",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-82",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 82 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "82",
+      "minPairs": null,
+      "expectedPairs": [
+        "82"
+      ],
+      "expectedLigature": "82",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-83",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 83 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "83",
+      "minPairs": null,
+      "expectedPairs": [
+        "83"
+      ],
+      "expectedLigature": "83",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-84",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 84 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "84",
+      "minPairs": null,
+      "expectedPairs": [
+        "84"
+      ],
+      "expectedLigature": "84",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-85",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 85 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "85",
+      "minPairs": null,
+      "expectedPairs": [
+        "85"
+      ],
+      "expectedLigature": "85",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-86",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 86 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "86",
+      "minPairs": null,
+      "expectedPairs": [
+        "86"
+      ],
+      "expectedLigature": "86",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-87",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 87 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "87",
+      "minPairs": null,
+      "expectedPairs": [
+        "87"
+      ],
+      "expectedLigature": "87",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-88",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 88 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "88",
+      "minPairs": null,
+      "expectedPairs": [
+        "88"
+      ],
+      "expectedLigature": "88",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-89",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 89 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "89",
+      "minPairs": null,
+      "expectedPairs": [
+        "89"
+      ],
+      "expectedLigature": "89",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-90",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 90 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "90",
+      "minPairs": null,
+      "expectedPairs": [
+        "90"
+      ],
+      "expectedLigature": "90",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-91",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 91 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "91",
+      "minPairs": null,
+      "expectedPairs": [
+        "91"
+      ],
+      "expectedLigature": "91",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-92",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 92 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "92",
+      "minPairs": null,
+      "expectedPairs": [
+        "92"
+      ],
+      "expectedLigature": "92",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-93",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 93 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "93",
+      "minPairs": null,
+      "expectedPairs": [
+        "93"
+      ],
+      "expectedLigature": "93",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-94",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 94 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "94",
+      "minPairs": null,
+      "expectedPairs": [
+        "94"
+      ],
+      "expectedLigature": "94",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-95",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 95 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "95",
+      "minPairs": null,
+      "expectedPairs": [
+        "95"
+      ],
+      "expectedLigature": "95",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-96",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 96 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "96",
+      "minPairs": null,
+      "expectedPairs": [
+        "96"
+      ],
+      "expectedLigature": "96",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-97",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 97 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "97",
+      "minPairs": null,
+      "expectedPairs": [
+        "97"
+      ],
+      "expectedLigature": "97",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-98",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 98 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "98",
+      "minPairs": null,
+      "expectedPairs": [
+        "98"
+      ],
+      "expectedLigature": "98",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-PAIR-99",
+      "req": "REQ-01",
+      "description": "Exhaustive pair value 99 (1 Gole symbol)",
+      "mode": "identifier",
+      "input": "99",
+      "minPairs": null,
+      "expectedPairs": [
+        "99"
+      ],
+      "expectedLigature": "99",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-000",
+      "req": "REQ-02",
+      "description": "Zero boundary",
+      "mode": "integer",
+      "input": "0",
+      "minPairs": null,
+      "expectedPairs": [
+        "00"
+      ],
+      "expectedLigature": "00",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-007",
+      "req": "REQ-02",
+      "description": "Single-digit odd length",
+      "mode": "integer",
+      "input": "7",
+      "minPairs": null,
+      "expectedPairs": [
+        "07"
+      ],
+      "expectedLigature": "07",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-099",
+      "req": "REQ-02",
+      "description": "Upper single-pair boundary",
+      "mode": "integer",
+      "input": "99",
+      "minPairs": null,
+      "expectedPairs": [
+        "99"
+      ],
+      "expectedLigature": "99",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-100",
+      "req": "REQ-02",
+      "description": "Lower two-pair boundary (odd length 3)",
+      "mode": "integer",
+      "input": "100",
+      "minPairs": null,
+      "expectedPairs": [
+        "01",
+        "00"
+      ],
+      "expectedLigature": "0100",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-101",
+      "req": "REQ-02",
+      "description": "Two-pair boundary + 1",
+      "mode": "integer",
+      "input": "101",
+      "minPairs": null,
+      "expectedPairs": [
+        "01",
+        "01"
+      ],
+      "expectedLigature": "0101",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-999",
+      "req": "REQ-03",
+      "description": "Odd length 3 upper",
+      "mode": "integer",
+      "input": "999",
+      "minPairs": null,
+      "expectedPairs": [
+        "09",
+        "99"
+      ],
+      "expectedLigature": "0999",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-1000",
+      "req": "REQ-02",
+      "description": "Even length 4 lower",
+      "mode": "integer",
+      "input": "1000",
+      "minPairs": null,
+      "expectedPairs": [
+        "10",
+        "00"
+      ],
+      "expectedLigature": "1000",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-9999",
+      "req": "REQ-02",
+      "description": "Upper two-pair boundary",
+      "mode": "integer",
+      "input": "9999",
+      "minPairs": null,
+      "expectedPairs": [
+        "99",
+        "99"
+      ],
+      "expectedLigature": "9999",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-10000",
+      "req": "REQ-03",
+      "description": "Odd length 5 lower",
+      "mode": "integer",
+      "input": "10000",
+      "minPairs": null,
+      "expectedPairs": [
+        "01",
+        "00",
+        "00"
+      ],
+      "expectedLigature": "010000",
+      "expectedCount": 3,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BND-123456",
+      "req": "REQ-02",
+      "description": "Canonical example from spec",
+      "mode": "integer",
+      "input": "123456",
+      "minPairs": null,
+      "expectedPairs": [
+        "12",
+        "34",
+        "56"
+      ],
+      "expectedLigature": "123456",
+      "expectedCount": 3,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ODD-1",
+      "req": "REQ-03",
+      "description": "Odd length 1 digit",
+      "mode": "integer",
+      "input": "1",
+      "minPairs": null,
+      "expectedPairs": [
+        "01"
+      ],
+      "expectedLigature": "01",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ODD-123",
+      "req": "REQ-03",
+      "description": "Odd length 3 digits",
+      "mode": "integer",
+      "input": "123",
+      "minPairs": null,
+      "expectedPairs": [
+        "01",
+        "23"
+      ],
+      "expectedLigature": "0123",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ODD-12345",
+      "req": "REQ-03",
+      "description": "Odd length 5 digits",
+      "mode": "integer",
+      "input": "12345",
+      "minPairs": null,
+      "expectedPairs": [
+        "01",
+        "23",
+        "45"
+      ],
+      "expectedLigature": "012345",
+      "expectedCount": 3,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ODD-1234567",
+      "req": "REQ-03",
+      "description": "Odd length 7 digits",
+      "mode": "integer",
+      "input": "1234567",
+      "minPairs": null,
+      "expectedPairs": [
+        "01",
+        "23",
+        "45",
+        "67"
+      ],
+      "expectedLigature": "01234567",
+      "expectedCount": 4,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-INT-LEADZERO",
+      "req": "REQ-04",
+      "description": "Integer mode strips redundant leading zeros",
+      "mode": "integer",
+      "input": "000123",
+      "minPairs": null,
+      "expectedPairs": [
+        "01",
+        "23"
+      ],
+      "expectedLigature": "0123",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-INT-MINPAIRS",
+      "req": "REQ-04",
+      "description": "Integer mode honors minPairs=3",
+      "mode": "integer",
+      "input": "7",
+      "minPairs": 3,
+      "expectedPairs": [
+        "00",
+        "00",
+        "07"
+      ],
+      "expectedLigature": "000007",
+      "expectedCount": 3,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ID-00",
+      "req": "REQ-05",
+      "description": "All-zero 2-digit identifier",
+      "mode": "identifier",
+      "input": "00",
+      "minPairs": null,
+      "expectedPairs": [
+        "00"
+      ],
+      "expectedLigature": "00",
+      "expectedCount": 1,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ID-000",
+      "req": "REQ-05",
+      "description": "All-zero 3-digit identifier pads left",
+      "mode": "identifier",
+      "input": "000",
+      "minPairs": null,
+      "expectedPairs": [
+        "00",
+        "00"
+      ],
+      "expectedLigature": "0000",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ID-0007",
+      "req": "REQ-05",
+      "description": "4-digit ID with 3 leading zeros",
+      "mode": "identifier",
+      "input": "0007",
+      "minPairs": null,
+      "expectedPairs": [
+        "00",
+        "07"
+      ],
+      "expectedLigature": "0007",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ID-00123",
+      "req": "REQ-05",
+      "description": "5-digit ID with leading zeros pads to 6",
+      "mode": "identifier",
+      "input": "00123",
+      "minPairs": null,
+      "expectedPairs": [
+        "00",
+        "01",
+        "23"
+      ],
+      "expectedLigature": "000123",
+      "expectedCount": 3,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ID-000000",
+      "req": "REQ-05",
+      "description": "6-digit all-zero identifier",
+      "mode": "identifier",
+      "input": "000000",
+      "minPairs": null,
+      "expectedPairs": [
+        "00",
+        "00",
+        "00"
+      ],
+      "expectedLigature": "000000",
+      "expectedCount": 3,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ID-MINP2",
+      "req": "REQ-05",
+      "description": "Identifier '7' padded with minPairs=2",
+      "mode": "identifier",
+      "input": "7",
+      "minPairs": 2,
+      "expectedPairs": [
+        "00",
+        "07"
+      ],
+      "expectedLigature": "0007",
+      "expectedCount": 2,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ID-MINP4",
+      "req": "REQ-05",
+      "description": "Identifier '0042' padded with minPairs=4",
+      "mode": "identifier",
+      "input": "0042",
+      "minPairs": 4,
+      "expectedPairs": [
+        "00",
+        "00",
+        "00",
+        "42"
+      ],
+      "expectedLigature": "00000042",
+      "expectedCount": 4,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BIG-50",
+      "req": "REQ-06",
+      "description": "50-digit even-length integer string",
+      "mode": "integer",
+      "input": "12345678901234567890123456789012345678901234567890",
+      "minPairs": null,
+      "expectedPairs": [
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90"
+      ],
+      "expectedLigature": "12345678901234567890123456789012345678901234567890",
+      "expectedCount": 25,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BIG-51",
+      "req": "REQ-06",
+      "description": "51-digit odd-length integer string",
+      "mode": "integer",
+      "input": "912345678901234567890123456789012345678901234567890",
+      "minPairs": null,
+      "expectedPairs": [
+        "09",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90"
+      ],
+      "expectedLigature": "0912345678901234567890123456789012345678901234567890",
+      "expectedCount": 26,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-BIG-64-ID",
+      "req": "REQ-06",
+      "description": "64-digit identifier string with 4 leading zeros",
+      "mode": "identifier",
+      "input": "0000123456789012345678901234567890123456789012345678901234567890",
+      "minPairs": null,
+      "expectedPairs": [
+        "00",
+        "00",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90",
+        "12",
+        "34",
+        "56",
+        "78",
+        "90"
+      ],
+      "expectedLigature": "0000123456789012345678901234567890123456789012345678901234567890",
+      "expectedCount": 32,
+      "expectedErrorCode": null
+    },
+    {
+      "id": "VEC-ERR-EMPTY",
+      "req": "REQ-07",
+      "description": "Empty string input",
+      "mode": "integer",
+      "input": "",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_EMPTY_INPUT"
+    },
+    {
+      "id": "VEC-ERR-WS-ONLY",
+      "req": "REQ-07",
+      "description": "Whitespace-only string",
+      "mode": "integer",
+      "input": "   ",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_WHITESPACE"
+    },
+    {
+      "id": "VEC-ERR-WS-LEAD",
+      "req": "REQ-07",
+      "description": "Leading whitespace",
+      "mode": "integer",
+      "input": " 123",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_WHITESPACE"
+    },
+    {
+      "id": "VEC-ERR-WS-TRAIL",
+      "req": "REQ-07",
+      "description": "Trailing whitespace",
+      "mode": "integer",
+      "input": "123 ",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_WHITESPACE"
+    },
+    {
+      "id": "VEC-ERR-WS-MID",
+      "req": "REQ-07",
+      "description": "Embedded space",
+      "mode": "integer",
+      "input": "12 34",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_WHITESPACE"
+    },
+    {
+      "id": "VEC-ERR-PLUS",
+      "req": "REQ-07",
+      "description": "Leading plus sign (+)",
+      "mode": "integer",
+      "input": "+123",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_SIGN_NOT_ALLOWED"
+    },
+    {
+      "id": "VEC-ERR-MINUS",
+      "req": "REQ-07",
+      "description": "Leading ASCII minus sign (-)",
+      "mode": "integer",
+      "input": "-123",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_SIGN_NOT_ALLOWED"
+    },
+    {
+      "id": "VEC-ERR-UMINUS",
+      "req": "REQ-07",
+      "description": "Leading Unicode minus sign (U+2212)",
+      "mode": "integer",
+      "input": "−123",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_SIGN_NOT_ALLOWED"
+    },
+    {
+      "id": "VEC-ERR-DEC",
+      "req": "REQ-07",
+      "description": "Decimal point inside input",
+      "mode": "integer",
+      "input": "12.5",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_DECIMAL_NOT_ALLOWED"
+    },
+    {
+      "id": "VEC-ERR-DEC-LEAD",
+      "req": "REQ-07",
+      "description": "Leading decimal point",
+      "mode": "integer",
+      "input": ".5",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_DECIMAL_NOT_ALLOWED"
+    },
+    {
+      "id": "VEC-ERR-DEC-TRAIL",
+      "req": "REQ-07",
+      "description": "Trailing decimal point",
+      "mode": "integer",
+      "input": "12.",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_DECIMAL_NOT_ALLOWED"
+    },
+    {
+      "id": "VEC-ERR-ARABIC",
+      "req": "REQ-07",
+      "description": "Arabic-Indic digits",
+      "mode": "integer",
+      "input": "١٢٣",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_UNICODE_LOOKALIKE_DIGIT"
+    },
+    {
+      "id": "VEC-ERR-FULLWIDTH",
+      "req": "REQ-07",
+      "description": "Full-width Unicode digits",
+      "mode": "integer",
+      "input": "１２３",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_UNICODE_LOOKALIKE_DIGIT"
+    },
+    {
+      "id": "VEC-ERR-DEVANAGARI",
+      "req": "REQ-07",
+      "description": "Devanagari digits",
+      "mode": "integer",
+      "input": "१२३",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_UNICODE_LOOKALIKE_DIGIT"
+    },
+    {
+      "id": "VEC-ERR-BENGALI",
+      "req": "REQ-07",
+      "description": "Bengali digits",
+      "mode": "integer",
+      "input": "০১২",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_UNICODE_LOOKALIKE_DIGIT"
+    },
+    {
+      "id": "VEC-ERR-ALPHA",
+      "req": "REQ-07",
+      "description": "Alphabetic text",
+      "mode": "integer",
+      "input": "abc",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_NON_NUMERIC"
+    },
+    {
+      "id": "VEC-ERR-ALNUM",
+      "req": "REQ-07",
+      "description": "Mixed alphanumeric",
+      "mode": "integer",
+      "input": "12a34",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_NON_NUMERIC"
+    },
+    {
+      "id": "VEC-ERR-COMMA",
+      "req": "REQ-07",
+      "description": "Comma separator inside input",
+      "mode": "integer",
+      "input": "12,345",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_NON_NUMERIC"
+    },
+    {
+      "id": "VEC-ERR-NAN",
+      "req": "REQ-07",
+      "description": "Literal NaN string",
+      "mode": "integer",
+      "input": "NaN",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_NON_NUMERIC"
+    },
+    {
+      "id": "VEC-ERR-INF",
+      "req": "REQ-07",
+      "description": "Literal Infinity string",
+      "mode": "integer",
+      "input": "Infinity",
+      "minPairs": null,
+      "expectedPairs": null,
+      "expectedLigature": null,
+      "expectedCount": null,
+      "expectedErrorCode": "ERR_NON_NUMERIC"
+    }
+  ]
+}
